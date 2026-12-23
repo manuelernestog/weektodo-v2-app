@@ -219,5 +219,10 @@
     "pendingTasksYesterday": "You have {0} pending tasks yesterday.",
     "pendingTasksToday": "You have {0} scheduled tasks today.",
     "pendingTasksYesterdayAndToday": "You have {0} pending tasks yesterday and {1} scheduled tasks today."
+  },
+  "deprecation": {
+    "message": "WeekToDo 3 is out (v2 deprecated). Export your data to the desktop app — web version ends March 1, 2027.",
+    "exportBtn": "Export data",
+    "downloadBtn": "Download WeekToDo 3"
   }
 }

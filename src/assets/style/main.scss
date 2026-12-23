@@ -14,10 +14,13 @@ body {
 
 .app-container {
   height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 .app-body {
-  height: 100%;
+  flex: 1;
+  min-height: 0;
 }
 
 .hiddenSplashScreen {
@@ -386,6 +389,7 @@ i {
 .ready-to-print {
   .mobile,
   .side-bar,
+  .deprecation-banner,
   .todo-lists-container > .slider-btn,
   .sidebar-extra-menu,
   .divider-icons-container {

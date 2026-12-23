@@ -219,5 +219,10 @@
     "themeText": "Możesz wybrać jasny lub ciemny motyw zgodnie z własnymi preferencjami.",
     "welcome": "Witamy w WeekToDo",
     "welcomeText": "Minimalistyczny Tygodniowy Menedżer Zadań skoncentrowany na prywatności. \nAby rozpocząć, wybierz swój język."
+  },
+  "deprecation": {
+    "message": "WeekToDo 3 jest już dostępny (v2 wycofana). Wyeksportuj dane do aplikacji desktopowej — wersja webowa znika 1 marca 2027.",
+    "exportBtn": "Eksportuj dane",
+    "downloadBtn": "Pobierz WeekToDo 3"
   }
 }

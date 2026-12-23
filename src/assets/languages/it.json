@@ -219,5 +219,10 @@
     "pendingTasksYesterday": "Hai {0} attività in sospeso ieri.",
     "pendingTasksToday": "Hai {0} attività pianificate oggi.",
     "pendingTasksYesterdayAndToday": "Hai {0} attività in sospeso ieri e {1} attività pianificate oggi."
+  },
+  "deprecation": {
+    "message": "WeekToDo 3 è disponibile (v2 deprecata). Esporta i dati nell’app desktop — la versione web chiude il 1° marzo 2027.",
+    "exportBtn": "Esporta dati",
+    "downloadBtn": "Scarica WeekToDo 3"
   }
 }

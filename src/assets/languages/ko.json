@@ -219,5 +219,10 @@
     "pendingTasksYesterday": "어제 보류 중인 작업이 {0}개 있습니다.",
     "pendingTasksToday": "오늘 예약된 작업이 {0}개 있습니다.",
     "pendingTasksYesterdayAndToday": "어제 보류 중인 작업이 {0}개 있고 오늘 예약된 작업이 {1}개 있습니다."
+  },
+  "deprecation": {
+    "message": "WeekToDo 3가 출시되었습니다(v2 지원 중단). 데이터를 데스크톱 앱으로 내보내세요 — 웹 버전은 2027년 3월 1일 종료됩니다.",
+    "exportBtn": "데이터 내보내기",
+    "downloadBtn": "WeekToDo 3 다운로드"
   }
 }

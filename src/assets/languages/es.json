@@ -219,5 +219,10 @@
     "pendingTasksYesterday": "Tienes {0} tareas pendientes ayer.",
     "pendingTasksToday": "Tienes {0} tareas programadas hoy.",
     "pendingTasksYesterdayAndToday": "Tienes {0} tareas pendientes ayer y {1} tareas programadas hoy."
+  },
+  "deprecation": {
+    "message": "WeekToDo 3 ya está disponible (v2 obsoleta). Exporta tus datos a la app de escritorio — la web cierra el 1 de marzo de 2027.",
+    "exportBtn": "Exportar datos",
+    "downloadBtn": "Descargar WeekToDo 3"
   }
 }

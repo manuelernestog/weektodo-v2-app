@@ -219,5 +219,10 @@
     "pendingTasksYesterday": "Dün bekleyen {0} görevin var.",
     "pendingTasksToday": "Bugün {0} planlanmış göreviniz var.",
     "pendingTasksYesterdayAndToday": "Dün bekleyen {0} göreviniz ve bugün {1} zamanlanmış göreviniz var."
+  },
+  "deprecation": {
+    "message": "WeekToDo 3 yayınlandı (v2 kullanım dışı). Verilerinizi masaüstü uygulamasına aktarın — web sürümü 1 Mart 2027’de kapanıyor.",
+    "exportBtn": "Verileri dışa aktar",
+    "downloadBtn": "WeekToDo 3’ü indir"
   }
 }

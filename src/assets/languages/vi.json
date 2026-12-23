@@ -219,5 +219,10 @@
     "pendingTasksYesterday": "Bạn có {0} công việc đang chờ hôm qua.",
     "pendingTasksToday": "Bạn có {0} công việc được lên lịch hôm nay.",
     "pendingTasksYesterdayAndToday": "Bạn có {0} công việc đang chờ hôm qua và {1} công việc được lên lịch hôm nay."
+  },
+  "deprecation": {
+    "message": "WeekToDo 3 đã ra mắt (v2 ngừng hỗ trợ). Xuất dữ liệu sang ứng dụng máy tính — bản web đóng ngày 1/3/2027.",
+    "exportBtn": "Xuất dữ liệu",
+    "downloadBtn": "Tải WeekToDo 3"
   }
 }

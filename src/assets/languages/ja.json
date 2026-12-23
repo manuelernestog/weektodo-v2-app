@@ -219,5 +219,10 @@
     "pendingTasksYesterday": "昨日、{0}の保留中のタスクがあります。",
     "pendingTasksToday": "今日、{0}のスケジュールされたタスクがあります。",
     "pendingTasksYesterdayAndToday": "昨日は{0}の保留中のタスクがあり、今日は{1}のスケジュールされたタスクがあります。"
+  },
+  "deprecation": {
+    "message": "WeekToDo 3 が公開されました（v2 は非推奨）。デスクトップ版へデータを移行してください — Web版は2027年3月1日終了。",
+    "exportBtn": "データをエクスポート",
+    "downloadBtn": "WeekToDo 3 をダウンロード"
   }
 }

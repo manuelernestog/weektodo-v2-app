@@ -1,6 +1,7 @@
 <template>
   <input class="hidden-input-for-focus" type="text" />
   <div v-show="compatible" id="app-container" class="app-container" :class="{ 'dark-theme': darkTheme }">
+    <deprecation-banner></deprecation-banner>
     <div class="hidden-mobile app-body" :style="{ zoom: `${zoom}%` }">
       <splash-screen ref="splash"></splash-screen>
       <side-bar @change-date="setSelectedDate"></side-bar>
@@ -181,6 +182,7 @@ import ReorderCustomListsModal from "./views/ReorderCustomListsModal.vue";
 import toastMessage from "./components/toastMessage";
 import activeToDo from "./components/activeToDo.vue";
 import tasksHelper from "./helpers/tasksHelper";
+import deprecationBanner from "./components/deprecationBanner.vue";
 
 export default {
   name: "App",
@@ -202,6 +204,7 @@ export default {
     clearListModal,
     toastMessage,
     activeToDo,
+    deprecationBanner,
   },
   data() {
     return {
